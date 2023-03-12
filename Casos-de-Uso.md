@@ -1,9 +1,5 @@
-Prestador de serviço:
-Realiza cadastro
-
-
-Cliente:
-Realiza cadastro
-
-Funcionar: 
-Valida cadastro
+| ATOR   | DESCRIÇÃO |
+|--------|-----------|
+|CLIENTE | USUÁRIO QUE NECESSITA DE UM PRESTADOR DE SERVIÇO|
+|PRESTADOR DE SERVIÇOS | USUÁRIO QUE DIVULGA SEUS SERVIÇOS NO APLICATIVO |
+|FUNCIONÁRIO | RESPONSÁVEL POR VALIDAR OS DADOS DOS USUÁRIOS |
