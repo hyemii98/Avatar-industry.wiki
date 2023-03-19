@@ -17,4 +17,5 @@
 ## Fluxo Principal
 1. O ator escolhe a opção de Realizar pedido.
 2. O sistema pede a confirmação do pedido.
-3. O sistema informa o Prestador de serviço.
+3. O ator confirma o pedido.
+4. O sistema informa o Prestador de serviço.
