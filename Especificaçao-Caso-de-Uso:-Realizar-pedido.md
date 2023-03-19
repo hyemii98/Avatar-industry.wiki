@@ -19,3 +19,4 @@
 2. O sistema pede a confirmação do pedido.
 3. O ator confirma o pedido.
 4. O sistema informa o Prestador de serviço.
+5. o Prestador de serviço aceita o pedido.
