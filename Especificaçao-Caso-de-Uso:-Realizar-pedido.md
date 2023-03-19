@@ -4,8 +4,8 @@
 
 ## Realizar pedido
 
-* Atores Principal: Cliente
-* Atores Secundário: Prestador de serviço
+* Atores principal: Cliente
+* Atores secundário: Prestador de serviço
 * Nome: Realizar pedido
 * Descrição: Cliente envia um pedido para o Prestador de serviço
 * Complexidade: Baixa
