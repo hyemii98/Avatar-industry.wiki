@@ -1,7 +1,6 @@
 ![202027289-fb0553a9-1012-4dca-b463-123e306c61f1](https://user-images.githubusercontent.com/82001150/227806197-5021523c-c6f8-4e54-80f7-4f0ca397437e.png)
 
 | PRESTADORDESERVICO |
-|--------|-----------|
 | DADO   | DESCRIÇÃO |
 |NOME | NOME DO PRESTADOR DE SERVIÇO|
 |CPF | CPF DO PRESTADOR DE SERVIÇO|
