@@ -1,3 +1,4 @@
 
-![image](https://github.com/hyemii98/Avatar-industry/assets/101259424/11947a65-50e3-4512-a3bb-52d81b4ab0b4)
+![image](https://github.com/hyemii98/Avatar-industry/assets/101259424/187af118-0623-40fd-b676-d783546d6b9c)
+
 
